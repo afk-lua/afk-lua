@@ -4,13 +4,13 @@
 
 I'm a software engineer from Turkey, and I have been developing for games for six years. I hold a master's degree in Software Engineering from Boğaziçi University, which I finished in 2025 on a half scholarship.
 
-It started with FiveM. I wanted to change how a server worked, learned enough to do it, and never really stopped. From there I moved on to Mount & Blade, Roblox and Unturned. Each one has its own engine, its own limits and its own kind of player, and moving between them taught me to understand how a game works before I add anything to it.
+I started out with FiveM. From there I moved on to Mount & Blade, Roblox and Unturned. Each one has its own engine, its own limits and its own kind of player, and moving between them taught me to understand how a game works before I add anything to it.
 
 Today most of my time goes into ArcaneMP, the multiplayer mod for Hogwarts Legacy.
 
 ### Games I have developed for
 
-| | |
+| Game | What it is |
 |:--|:--|
 | **FiveM** | Grand Theft Auto V multiplayer, and where I started |
 | **Mount & Blade** | Medieval combat and large battles |
