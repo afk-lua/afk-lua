@@ -411,5 +411,5 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="im
 </g>
 </svg>
 '''
-(HERE.parent / "banner.svg").write_text(svg, encoding="utf-8", newline="\n")
+(HERE.parent / "zoo.svg").write_text(svg, encoding="utf-8", newline="\n")
 print(len(svg) // 1024, "KB")
