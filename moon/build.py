@@ -25,4 +25,5 @@ else:
     f = [frame(p) for p in src]
     n = 14
     for i in range(n): f[-n + i] = Image.blend(f[-n + i], f[0], (i + 1) / (n + 1))
-    f[0].save("moon.webp", save_all=True, append_images=f[1:], duration=60, loop=0, quality=82, method=6)
+    f = f[42:] + f[:42]
+    f[0].save("lua.webp", save_all=True, append_images=f[1:], duration=60, loop=0, quality=82, method=6)
