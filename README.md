@@ -6,7 +6,7 @@ I'm a software engineer from Turkey, and I have been developing for games for si
 
 I started out with FiveM. From there I moved on to Mount & Blade, Roblox and Unturned. Each one has its own engine, its own limits and its own kind of player, and moving between them taught me to understand how a game works before I add anything to it.
 
-Today most of my time goes into ArcaneMP, the multiplayer mod for Hogwarts Legacy.
+RedM is where my work reached the most people, with close to 500 sales on that platform alone. Today most of my time goes into ArcaneMP, the multiplayer mod for Hogwarts Legacy.
 
 ### Games I have developed for
 
@@ -16,7 +16,7 @@ Today most of my time goes into ArcaneMP, the multiplayer mod for Hogwarts Legac
 | **Mount & Blade** | Medieval combat and large battles |
 | **Roblox** | Games inside a platform with its own engine and language |
 | **Unturned** | Open world survival |
-| **RedM** | Red Dead Redemption 2 roleplay servers |
+| **RedM** | Red Dead Redemption 2 roleplay servers, close to 500 sales |
 | **ArcaneMP** | Hogwarts Legacy multiplayer, my main focus now |
 
 ### What I build
@@ -33,7 +33,7 @@ I make the parts of a server that players use every day: menus, shops, wardrobes
 
 ### Tools
 
-Lua, JavaScript and TypeScript for game code, HTML and CSS for interfaces, MySQL for data.
+Lua, C#, JavaScript and TypeScript for game code, HTML and CSS for interfaces, MySQL for data.
 
 ### Contact
 
